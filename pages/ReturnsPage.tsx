@@ -43,7 +43,7 @@ const ReturnsPage: React.FC = () => {
           <section className="bg-amber-50 p-8 rounded-3xl border border-amber-100">
             <h3 className="text-xl font-bold serif mb-4 text-amber-900">How to initiate a return?</h3>
             <p className="text-amber-800 text-sm mb-6">
-              Please contact our support team via WhatsApp at +8801720267213 or email returns@meheditailors.com 
+              Please contact our support team via WhatsApp at +8801812249596 or email meheditailorsandfabrics@gmail.com 
               with your Order ID and photos of the item.
             </p>
             <button className="bg-amber-600 text-white px-8 py-3 rounded-full font-bold text-xs uppercase tracking-widest hover:bg-amber-700 transition">
